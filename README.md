@@ -18,6 +18,22 @@ This is a template for creating applications using Next.js 14 (pages directory) 
 - [Framer Motion](https://www.framer.com/motion)
 - [next-themes](https://github.com/pacocoursey/next-themes)
 
+##Roles
+- Emilia Mahmoodi: Lead Architect, Researcher, Editor
+- Email: emilia.mahmoodi.945@my.csun.edu
+
+- Christian Rusanovsky: Application Developer, Tester
+- Email: christian.rusanovsky.762@my.csun.edu
+  
+- Andy Moughalian:Database Developer, User Experience
+- Email:andy.moughalian.457@my.csun.edu
+  
+- Roee Palmon: Editor, Tester, Master of a specific technology, Repo master
+- Email: roee.palmon.913@my.csun.edu
+  
+- Novali Plascencia: Project Manager, Editor, Optimist
+- Email: novali.plascencia.492@my.csun.edu
+
 ## How to Use
 
 To create a new project based on this template using `create-next-app`, run the following command:
